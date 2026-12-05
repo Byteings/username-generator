@@ -1,0 +1,19 @@
+{
+  "name": "roblox-rare-username-scanner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scans and re-verifies every 3-4 character Roblox username against the signup validation endpoint.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
